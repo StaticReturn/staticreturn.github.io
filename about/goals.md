@@ -10,7 +10,7 @@ nav_order: 1
 * Roleplay focus.
 * Simple.
 
-### Problem Solving
-Most modern TTRPGs focus on problem solving with your character sheet.  There is a trap?  Check which character has the biggest number and then have him roll dice.  Do math.  Compare the result to the rules and you've got your outcome.
+### Philosophy
+A rules lite game system where the focus is the characters, the narration, and the story.
 
-This is okay, but not what excites me.  I would rather solve problems with my decision making.  My character sheet lets me know what my character is good at, but what really drives the story are my choices and creativity.
+Gameplay should be driven from whats happening in the world and player imagination, not by using your character sheet as a checklist of possible moves.

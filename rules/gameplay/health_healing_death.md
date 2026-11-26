@@ -1,5 +1,5 @@
 ---
-title: Health, Healing, Death
+title: Health
 nav_order: 5
 parent: Gameplay
 ---
