@@ -8,6 +8,7 @@ nav_order: 5
 You are a child of the wilderness first, the wild and the beasts your true family.
 
 ### Skills
+* **Nature**
 * **Wilderness Survival**
 
 ### Abilities

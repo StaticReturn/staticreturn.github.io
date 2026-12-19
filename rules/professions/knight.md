@@ -15,7 +15,7 @@ Nobility and those with political power.
 * **Knowledge: History**
 * **Knowledge: Nobility**
 * **Knowledge: War**
-* **Mounted Riding & Combat**
+* **Riding & Mounted Combat**
 
 ### Abilities
 * All armor move reduction is reduced by 1.

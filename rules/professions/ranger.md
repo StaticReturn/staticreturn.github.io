@@ -13,7 +13,8 @@ Villagers.
 ### Skills
 * **Ambushing**
 * **Hunting**
-* **Wilderness Stealth**
+* **Nature**
 * **Snares and Traps**
 * **Tracking**
+* **Wilderness Stealth**
 * **Wilderness Survival**
